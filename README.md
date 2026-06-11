@@ -68,6 +68,3 @@ looking:   Data Science / Software Engineering internship — Brainport region
 
 ---
 
-<p align="center">
-  <i>Currently building things at <strong>VDL Konings</strong> and looking for my next challenge in the Brainport ecosystem.</i>
-</p>
